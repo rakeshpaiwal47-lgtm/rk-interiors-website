@@ -1,0 +1,1 @@
+import { Eyebrow, FAQ } from '@/components/sections';export const metadata={title:'Frequently Asked Questions'};export default function FAQPage(){return <><section className="page-hero"><Eyebrow>Questions, answered</Eyebrow><h1 className="display">A little more<br/><em>clarity.</em></h1></section><section className="section"><FAQ/></section></>}

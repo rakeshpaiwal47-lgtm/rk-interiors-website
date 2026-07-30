@@ -1,0 +1,4 @@
+'use client';
+import Link from 'next/link'; import { Menu, X } from 'lucide-react'; import { useState } from 'react'; import { ThemeToggle } from './theme-toggle';
+const links=[['Work','/portfolio'],['Services','/services'],['Studio','/about'],['Journal','/blog']];
+export function Header(){const [open,setOpen]=useState(false);return <header className="header"><Link href="/" className="logo"><strong>RK</strong><i/>INTERIORS</Link><nav className={open?'nav open':'nav'}>{links.map(([label,href])=><Link onClick={()=>setOpen(false)} key={href} href={href}>{label}</Link>)}<Link onClick={()=>setOpen(false)} className="nav-cta" href="/contact">Start a project ↗</Link></nav><div className="header-actions"><ThemeToggle/><button className="mobile-menu" onClick={()=>setOpen(!open)} aria-label="Toggle menu">{open?<X/>:<Menu/>}</button></div></header>}
