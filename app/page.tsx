@@ -29,9 +29,19 @@ export default function Home() {
           <p className="lead">
             We design modern homes with detailed space planning, premium 3D visualization, working drawings, and budget-friendly execution.
           </p>
-          <Link className="scroll" href="#work">
-            View Our Portfolio <ArrowDown size={15} />
-          </Link>
+          <div className="hero-buttons">
+  <Link className="primary-btn" href="#work">
+    View Our Portfolio
+  </Link>
+
+  <Link
+    className="secondary-btn"
+    href="https://wa.me/918529722409?text=Hi%20RK-INTERIORS,%20I%20want%20a%20free%20consultation."
+    target="_blank"
+  >
+    Book Free Consultation
+  </Link>
+</div>
         </div>
       </section>
       <section id="work" className="section">
